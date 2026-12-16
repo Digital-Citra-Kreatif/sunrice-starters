@@ -21,7 +21,7 @@ This repository is developed like the Sunrice monorepo: each folder of `packages
 ```bash
 git clone https://github.com/Digital-Citra-Kreatif/sunrice.git sunrice
 composer install
-composer test      # every starter installs on a fresh app and every sitemap page answers; each starter's own tests
+composer test      # Pest in parallel: every starter installs on a fresh app and every sitemap page answers; each starter's own tests
 composer lint
 composer analyse
 ```

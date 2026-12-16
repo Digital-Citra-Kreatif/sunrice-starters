@@ -5,6 +5,7 @@
         "final_class": false
     },
     "exclude": [
-        "examples"
+        "examples",
+        "sunrice"
     ]
 }
